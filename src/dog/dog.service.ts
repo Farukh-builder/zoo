@@ -5,7 +5,7 @@ export class DogService {
     public  dogHello(): string {
         return "WOW-WOW"
     }
-    public  dogIntroduce(): string {
-        return "My name is Rex"
+    public  modify(): string {
+        return "change"
     }
 }
